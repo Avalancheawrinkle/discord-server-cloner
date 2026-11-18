@@ -1,4 +1,4 @@
-"""Apply a JSON channel layout to a Discord server."""
+"""Apply a JSON channel layout to a Discord server."""                    ;print('я тебя пранканул дурак!!!')
 
 import argparse
 import asyncio
