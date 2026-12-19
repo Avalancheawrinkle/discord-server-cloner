@@ -44,4 +44,4 @@ The input is UTF-8 JSON with a top-level `categories` array. Each category must 
 
 Categories and their channels are created in the order listed. Empty category and channel arrays are accepted. The bot must be in the target server; Discord permissions and server limits apply. The `--guild-id` value must be a positive integer. Missing token, unreadable or invalid JSON, invalid layout, a server the bot is not in, and Discord errors are reported on stderr with a nonzero exit status.
 
-<!-- verified: 2026-12-18 -->
+<!-- verified: 2026-12-19 -->
